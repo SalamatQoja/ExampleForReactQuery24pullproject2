@@ -1,0 +1,39 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body{
+  background-color: rgb(164, 57, 57);
+  font-family: "Roboto";
+  margin: 0;
+  padding: 0;
+}
+
+.img3{
+ background-color: red;
+ border: none;
+
+}
+
+.img6{
+  border-radius: 50%;
+  border: 1px solid black;
+}
+
+.gift{
+  background-color: red;
+ overflow: hidden;
+}
+
+.border1{
+  border: 1px dashed ;
+}
+
+.icons{
+  transform: translate(-8px,5px);
+}
+
+
